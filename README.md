@@ -75,13 +75,6 @@ Upload a CSV with dates, product IDs, and quantities. The system auto-detects co
 └─────────────────────────────────────────────────────────────┘
 ```
 
-## What I Learned Building This
-
-- **CSV parsing is harder than it looks** — BOM stripping, delimiter detection, European number formats (`1.234,56`), ambiguous date formats (DD/MM vs MM/DD), Excel serial dates
-- **Holt-Winters with grid search** — 128 parameter combinations with automatic multiplicative/additive mode selection works surprisingly well as a baseline
-- **Hand-crafted features matter** — lag ratios, same-weekday lags, rolling EWM spans, and calendar encoding gave CatBoost/LightGBM a significant edge over raw features
-- **AI integration should degrade gracefully** — Gemini-powered column mapping falls back to heuristics when no API key is set
-
 ## Features
 
 <table>
