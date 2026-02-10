@@ -31,7 +31,7 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files (can opt-in for committing if needed)
-.env*
+.env*.local
 
 # vercel
 .vercel
@@ -39,3 +39,25 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# python worker
+ml-worker/.venv/
+
+# backup files
+*.backup.*
+*.backup.tsx
+*.backup.css
+
+# kaggle data (large)
+benchmarks/m5/calendar.csv
+benchmarks/m5/sales_train_*.csv
+
+# claude
+.claude/
+
+# python cache
+__pycache__/
+*.pyc
+
+# catboost artifacts
+ml-worker/catboost_info/

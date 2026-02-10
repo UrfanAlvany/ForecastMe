@@ -1,0 +1,57 @@
+{
+  "generatedAt": "2026-02-09T13:54:10.884Z",
+  "notes": [],
+  "datasets": [
+    {
+      "id": "m5-competition",
+      "label": "M5 Competition",
+      "description": "Official M5 daily unit sales benchmark (top-selling item_id aggregated across stores).",
+      "type": "m5",
+      "targetItem": "FOODS_3_090",
+      "rowCount": 1941,
+      "trainDays": 1913,
+      "holdoutDays": 28,
+      "rows": [
+        {
+          "modelType": "catboost",
+          "modelLabel": "CatBoost",
+          "evaluatedWithRequestedModel": true,
+          "status": "evaluated",
+          "metrics": {
+            "rmse": 55.97,
+            "mae": 46.24,
+            "mape": 8.91,
+            "bias": 10.59
+          },
+          "warnings": []
+        },
+        {
+          "modelType": "lightgbm",
+          "modelLabel": "LightGBM",
+          "evaluatedWithRequestedModel": true,
+          "status": "evaluated",
+          "metrics": {
+            "rmse": 59.24,
+            "mae": 47.83,
+            "mape": 9.06,
+            "bias": 16.1
+          },
+          "warnings": []
+        },
+        {
+          "modelType": "baseline",
+          "modelLabel": "Statistical Ensemble",
+          "evaluatedWithRequestedModel": true,
+          "status": "evaluated",
+          "metrics": {
+            "rmse": 106.53,
+            "mae": 93.45,
+            "mape": 17.93,
+            "bias": 20.49
+          },
+          "warnings": []
+        }
+      ]
+    }
+  ]
+}
