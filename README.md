@@ -7,7 +7,7 @@
 <br><br>
 
 **A learning project: demand forecasting from CSV upload to interactive charts.**<br>
-<sub>Built to explore end-to-end ML pipelines, not as a production SaaS.</sub>
+<sub>Built to explore end-to-end ML pipelines.</sub>
 
 <br>
 
